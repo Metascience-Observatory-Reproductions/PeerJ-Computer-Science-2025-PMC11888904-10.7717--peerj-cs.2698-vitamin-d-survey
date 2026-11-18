@@ -41,6 +41,8 @@ appears only for the genetic algorithm's crossover and mutation, and in a list o
 One program regenerates the dataset (the full version is `replay.py`):
 
 ```python
+import numpy as np
+
 np.random.seed(42)
 age   = np.random.randint(18, 90, 1200)
 sex   = np.random.choice(["Male", "Female"], 1200)
